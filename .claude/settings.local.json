@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r \"C:/Users/pbert/OneDrive/Desktop/glicotrack-temp/.\" \"C:/Users/pbert/OneDrive/Desktop/projeto/\")",
+      "Bash(rm -rf \"C:/Users/pbert/OneDrive/Desktop/glicotrack-temp\")",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl *)"
+    ]
+  }
+}
